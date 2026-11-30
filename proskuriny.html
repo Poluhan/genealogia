@@ -311,7 +311,7 @@ sources.querySelector("details").addEventListener("toggle",layout);
 by.zhWife.el.querySelector(".more").appendChild(sources);
 function layout(){y=240;
 [0,1,2,3,4,5].forEach(r=>{const ps=P.filter(p=>p.row===r);ps.forEach(p=>{p.el.style.minHeight="0px";p.h=p.el.offsetHeight;});
- const shut=ps.filter(p=>!p.el.classList.contains("open"));const tall=Math.max(0,...shut.map(p=>p.h));
+ const shut=ps.filter(p=>p!==by.zhWife&&!p.el.classList.contains("open"));const tall=Math.max(0,...shut.map(p=>p.h));
  shut.forEach(p=>{p.el.style.minHeight=tall+"px";p.h=tall;});const rowH=Math.max(tall,...ps.map(p=>p.h));
  ps.forEach(p=>{p.top=y;p.el.style.top=y+"px";});
  if(gls[r])gls[r].style.top=(y-46)+"px";
