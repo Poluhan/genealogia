@@ -45,7 +45,7 @@ svg{position:absolute;left:0;top:0}
 #xlink{position:absolute;left:0;top:0;pointer-events:none;overflow:visible;z-index:5}
 .restA,.restB{width:max-content}
 </style><style id="chernykh-portrait-crop">.card .portrait-crop{display:block;position:relative;width:118px;height:161px;margin:0 auto 2px;overflow:hidden;border-radius:5px}.card .portrait-crop img.ph{position:absolute;max-width:none!important;width:193.1px!important;height:257.5px!important;object-fit:fill;margin:0!important;border:0!important;border-radius:0;left:-53.6px;top:-37.5px}.card .portrait-crop.sergeyCh{height:131px}.card .portrait-crop.sergeyCh img.ph{width:165.3px!important;height:220.4px!important;left:-18.4px;top:-36.7px}</style><style>
-.z-sisters{position:absolute;width:205px;text-align:center;color:#24578a;font-size:13px;line-height:16px;scroll-margin:min(400px,calc(100vh - 80px)) 24px}
+.z-sisters{position:absolute;width:205px;text-align:center;color:#24578a;font-size:13px;line-height:16px;scroll-margin-inline:24px}
 .z-sources{margin:8px 0;color:#3f4c45;font-size:12.2px;line-height:1.34}
 .z-sources summary{font-weight:700;cursor:pointer}
 .z-sources p{margin:6px 0}
@@ -395,6 +395,7 @@ FAM.forEach(f=>{const [a,b]=f.p.map(i=>by[i]).sort((m,n)=>m.col-n.col);let y0,dx
  const sistersX=Cx(iraida), cardBottom=iraida.top+iraida.h;
  sistersNote.style.left=L(iraida.col)+"px";
  sistersNote.style.top=(cardBottom+25)+"px";
+ sistersNote.style.scrollMarginTop=`min(${iraida.h+49}px, calc(100vh - 72px))`;
  svg+=`<path id="zheltyshevy-arrow" aria-hidden="true" d="M${sistersX} ${cardBottom+2} v18 m-5 -5 l5 5 l5 -5" fill="none" stroke="#24578a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`;
  let by2=y;boxEls.forEach(d=>{d.style.top=y+"px";by2=Math.max(by2,y+d.offsetHeight+40);});
  const H=by2+20;page.style.height=H+"px";s.setAttribute("width",W);s.setAttribute("height",H);s.innerHTML=svg;
