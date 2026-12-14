@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Семейное древо · Полухины и Проскурины</title>
+<title>Семейное древо · Полухины, Проскурины и Бакалинские</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#f4f1e8;color:#1f2a24;font-family:Inter,"Helvetica Neue",Arial,sans-serif;line-height:1.5}
-main{max-width:880px;margin:0 auto;padding:56px 24px 64px}
+main{max-width:1080px;margin:0 auto;padding:56px 24px 64px}
 h1{margin:0 0 8px;font-size:clamp(30px,5vw,44px);letter-spacing:.5px;color:#1f3a2e}
 .lead{margin:0 0 36px;font-size:18px;color:#33413a;max-width:640px}
-.trees{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.trees{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:20px}
 a.tree{display:block;background:#fff;border-radius:14px;padding:24px 24px 22px;text-decoration:none;color:inherit;
   border:2px solid transparent;box-shadow:0 2px 8px rgba(0,0,0,.06);transition:border-color .15s,transform .15s}
 a.tree:hover,a.tree:focus-visible{border-color:#2f7a55;transform:translateY(-2px);outline:none}
@@ -31,7 +31,7 @@ footer{margin-top:28px;font-size:13px;color:#5d6b63}
 <body>
 <main>
 <h1>Семейное древо</h1>
-<p class="lead">Два древа: Полухины — от Александра Сергеевича, Проскурины — от Ирины Сергеевны. В каждом слева линия отца, справа линия матери. Нажмите на карточку или «+», чтобы открыть рассказ, документы и источники.</p>
+<p class="lead">Полухины, Проскурины и Бакалинские. Откройте нужную ветвь, чтобы посмотреть родственные связи, семейные фотографии и архивные документы.</p>
 
 <div class="trees">
   <a class="tree" href="polukhiny.html">
@@ -46,8 +46,13 @@ footer{margin-top:28px;font-size:13px;color:#5d6b63}
     <p>Линия отца — Проскурины · Черных · Желтышевы · Веретины.<br>Линия матери — Андреевы · Макеровы · Якушкины.</p>
     <span class="go">Открыть древо →</span>
   </a>
+  <a class="tree" href="bakalinskie.html">
+    <span class="tag">ХАРБИН · ОРСК · ВОРОНЕЖ</span>
+    <h2>Бакалинские</h2>
+    <p>Пётр Иванович, Александра Тимофеевна и Ида Петровна. Харбинские анкеты, переезд в СССР и архивное дело Петра.</p>
+    <span class="go">Открыть древо →</span>
+  </a>
 </div>
-
 
 <nav class="archive-nav" aria-label="Архивные материалы">
   <a href="proskuriny.html#zheltyshevy-address">Сёстры Ираиды Павловны</a>
@@ -67,7 +72,7 @@ footer{margin-top:28px;font-size:13px;color:#5d6b63}
   </ul>
 </section>
 
-<footer>Обновлено 13 декабря 2026 г.</footer>
+<footer>Обновлено 14 декабря 2026 г.</footer>
 </main>
 <script id="fresh-tree-links">document.addEventListener("click",function(e){var a=e.target.closest("a[href]");if(!a)return;var u=new URL(a.href,location.href);if(u.origin===location.origin&&/\.html$/.test(u.pathname)){u.searchParams.set("v",Date.now().toString());a.href=u.href;}},true);</script></body>
 </html>

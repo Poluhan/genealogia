@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Семейное древо · Бакалинские</title>
+<link rel="stylesheet" href="archive-cards.css?v=20261214">
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f4f1e8;
+  color: #24392f;
+  font: 16px/1.55 Inter, "Helvetica Neue", Arial, sans-serif;
+}
+main { width: min(100%, 1080px); margin: auto; padding: 28px clamp(16px, 4vw, 42px) 56px; }
+main .archive-nav { margin: 0 0 24px; }
+h1, h2, h3 { color: #1f3a2e; }
+h1 { margin: 0; font-size: clamp(36px, 8vw, 54px); line-height: 1.08; }
+h2 { margin: 0 0 16px; font-size: clamp(24px, 5vw, 34px); line-height: 1.16; }
+p { margin: 0 0 12px; }
+.location { margin-top: 8px; color: #485c51; font-size: 18px; }
+.lead { max-width: 68ch; margin: 14px 0 0; }
+a { color: #24578a; text-underline-offset: 3px; }
+a:focus-visible, summary:focus-visible { outline: 2px solid #24578a; outline-offset: 4px; }
+section { margin-top: 38px; scroll-margin-top: 20px; }
+.tree-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.tree-group { background: #ebe6d8; border-radius: 12px; padding: 16px; }
+.tree-group h3 { margin: 0 0 12px; font-size: 17px; }
+.tree, .tree ul { list-style: none; margin: 0; padding: 0; }
+.tree ul { display: grid; gap: 7px; margin: 8px 0 0 12px; padding-left: 13px; border-left: 2px solid #a5b6ac; }
+.tree ul > li { position: relative; }
+.tree ul > li::before {
+  content: "";
+  position: absolute;
+  left: -13px;
+  top: 1.15em;
+  width: 11px;
+  border-top: 1px solid #a5b6ac;
+}
+.tree-node { display: block; background: #fff; border: 1px solid #a5b6ac; border-radius: 7px; padding: 8px 10px; }
+.tree-node a { font-weight: 700; }
+.tree-node small { display: block; margin-top: 2px; color: #485c51; }
+.tree-note { margin: 12px 0 0; color: #42554a; font-size: 14px; }
+.archive-card { padding: 16px; }
+.archive-card h4 { color: #1f3a2e; margin: 16px 0 5px; }
+.archive-card ul, .archive-card ol { margin: 8px 0 12px; padding-left: 22px; }
+.biographies { display: grid; gap: 14px; }
+.ida-layout { display: grid; grid-template-columns: minmax(150px, 250px) minmax(0, 1fr); align-items: start; gap: 18px; }
+.family-photo { margin: 0; }
+.family-photo img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.family-photo figcaption { margin-top: 7px; color: #42554a; font-size: 13px; }
+.sources { margin-top: 10px; color: #42554a; font-size: 14px; }
+details + details { margin-top: 10px; }
+summary { width: fit-content; color: #24578a; font-weight: 700; cursor: pointer; }
+details p:first-of-type { margin-top: 8px; }
+footer { margin-top: 34px; color: #485c51; font-size: 13px; }
+@media (max-width: 720px) {
+  .tree-groups { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 520px) {
+  .ida-layout { grid-template-columns: minmax(0, 1fr); }
+  .family-photo { max-width: 250px; }
+}
+</style>
+</head>
+<body>
+<main>
+  <nav class="archive-nav" aria-label="Ветви семейного древа">
+    <a href="index.html">Все ветви</a>
+    <a href="polukhiny.html">Полухины</a>
+    <a href="proskuriny.html">Проскурины</a>
+    <a href="bakalinskie.html" aria-current="page">Бакалинские</a>
+  </nav>
+  <header>
+    <h1>Бакалинские</h1>
+    <p class="location">Киевская губерния · Маньчжурия · Орск · Воронеж</p>
+    <p class="lead">В архивном деле Петра Ивановича Бакалинского в Орске в 1937 году записаны его жена Александра Тимофеевна и шестилетняя дочь Ида. В документах встречаются фамилии Бакалинский и Баккалинский. <a href="#reply-ufsb">Ответ УФСБ</a></p>
+  </header>
+  <nav class="archive-nav" aria-label="Разделы ветви Бакалинских">
+    <a href="#family">Семейные связи</a>
+    <a href="#ida">Ида Петровна</a>
+    <a href="#harbin">Харбин и Пугачи</a>
+    <a href="#archives">Архивные документы</a>
+  </nav>
+
+  <section id="family" aria-labelledby="family-title">
+    <h2 id="family-title">Семейные связи</h2>
+    <div class="tree-groups">
+      <div class="tree-group">
+        <h3>Семья в Орске · дело 1937 года</h3>
+        <ul class="tree">
+          <li>
+            <span class="tree-node"><a href="#petr">Пётр Иванович Бакалинский</a><small>Супруга — <a href="#alexandra">Александра Тимофеевна</a></small></span>
+            <ul>
+              <li>
+                <span class="tree-node"><a href="#ida">Ида Петровна Баккалинская</a><small>Дочь · 1931–2025</small></span>
+                <ul><li><span class="tree-node"><a href="#elena">Елена</a><small>Дочь Иды по семейным сведениям</small></span></li></ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <div class="tree-group">
+        <h3>Семья в Маньчжурии · анкета БРЭМ</h3>
+        <ul class="tree">
+          <li>
+            <span class="tree-node"><a href="#ivan">Иван Петрович Баккалинский</a><small>Супруга — Мария Павловна по архивному указателю</small></span>
+            <ul>
+              <li><span class="tree-node"><a href="#georgiy">Георгий Иванович</a><small>Выезд в СССР в 1933 году</small></span></li>
+              <li><span class="tree-node"><a href="#alexander">Александр Иванович</a><small>Выезд в СССР в 1935 году</small></span></li>
+              <li><span class="tree-node"><a href="#ivan">Пётр Иванович</a><small>Выезд в СССР в 1935 году</small></span></li>
+              <li><span class="tree-node"><a href="#raisa">Раиса Ивановна</a><small>Дочь по архивному указателю</small></span></li>
+            </ul>
+          </li>
+        </ul>
+        <p class="tree-note">Связь двух групп поддерживают совпадения имён, отчеств и семейный рассказ. Для окончательной сверки нужны полные анкеты БРЭМ.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="profiles-title">
+    <h2 id="profiles-title">Люди и документы</h2>
+    <div class="biographies">
+      <article class="archive-card" id="petr">
+        <h3>Пётр Иванович Бакалинский</h3>
+        <p class="archive-meta"><time datetime="1906-06-29">29.06.1906</time> — <time datetime="1937-12-28">28.12.1937</time> · архивное уголовное дело № 9428-п</p>
+        <p>Родился в селе Орловецкая Буда Черкасского уезда Киевской губернии. По делу он был гражданином СССР, беспартийным, из крестьян-средняков, со средним техническим образованием. Работал тяговым диспетчером 3-го паровозного отделения станции Орск. До ареста жил в казённом доме № 29 при станции.</p>
+        <ol>
+          <li><time datetime="1937-11-12">12 ноября 1937 года</time> арестован на станции Орск. В составе семьи записаны жена Александра Тимофеевна, 1908 года рождения, и дочь Ида, 6 лет.</li>
+          <li><time datetime="1937-12-20">20 декабря 1937 года</time> осуждён в особом порядке комиссией НКВД и прокурора СССР по статьям 58-6, 58-9 и 58-11 УК РСФСР. <time datetime="1937-12-28">28 декабря</time> расстрелян в Оренбурге. Сведений о месте захоронения в деле нет.</li>
+          <li><time datetime="1958-02-11">11 февраля 1958 года</time> реабилитирован военным трибуналом Южно-Уральского военного округа.</li>
+        </ol>
+        <p class="sources"><a href="#reply-ufsb">Источник — ответ УФСБ по Оренбургской области № П-1301</a></p>
+      </article>
+
+      <article class="archive-card" id="ida">
+        <h3>Ида Петровна Баккалинская</h3>
+        <p class="archive-meta"><time datetime="1931-07-14">14.07.1931</time> — <time datetime="2025-03-10">10.03.2025</time> · Орск и Воронеж</p>
+        <div class="ida-layout">
+          <figure class="family-photo">
+            <a href="family-7cf52202e0.jpg"><img src="family-7cf52202e0.jpg" width="1440" height="1920" loading="lazy" decoding="async" alt="Семейная фотография Иды Петровны и Елены"></a>
+            <figcaption>Ида — вторая слева. Рядом её дочь Елена. Год съёмки неизвестен.</figcaption>
+          </figure>
+          <div>
+            <p>В деле отца в ноябре 1937 года Иде шесть лет. Даты рождения и смерти приведены по реестру Федеральной нотариальной палаты. Семья подтвердила, что запись относится к Иде Петровне, жившей в Воронеже.</p>
+            <p>Александр Николаевич Ульев — её брат по матери, сын Александры Тимофеевны и Николая Александровича Ульева. На семейном снимке Ульевых Ида стоит сзади, Александр — впереди.</p>
+            <p>По воспоминаниям семьи, Ида сохраняла фамилию Бакалинская и трижды была замужем. Первого мужа помнят как Семёна Борисовича, последнего — по фамилии Лосев. В семье называли 1939–1940 годы как возможное время переезда из Орска в Воронеж. Место рождения, дата переезда и место работы Иды пока уточняются.</p>
+            <p id="elena">Дочь <strong>Елена</strong> опознана рядом с Идой по семейной подписи к фотографии.</p>
+            <p class="sources"><a href="#petr">Дело отца</a> · <a href="https://notariat.ru/ru-ru/help/probate-cases/">Реестр наследственных дел ФНП</a> · <a href="polukhiny.html#uan">Карточка Александра Ульева</a></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="archive-card" id="alexandra">
+        <h3>Александра Тимофеевна Бакалинская, в дальнейшем Ульева</h3>
+        <p class="archive-meta"><time datetime="1908-04-16">16.04.1908</time> — <time datetime="1980-01-17">17.01.1980</time> · даты по подписи в семейном альбоме</p>
+        <p>По воспоминаниям сына, родилась в харбинском Сетельменте, училась в гимназии и коммерческом училище, вышла в Харбине за Петра. В семье её девичью фамилию называют Пугач. Записи о первом браке и рождении ещё разыскиваются.</p>
+        <p>Дело Петра фиксирует её в составе семьи на момент ареста в Орске в 1937 году. Семейная дата возвращения из Харбина — 1938 год — требует пересмотра. По воспоминаниям, в Орске Александра работала бухгалтером на элеваторе.</p>
+        <p>Её брак с Николаем Александровичем Ульевым зарегистрирован <time datetime="1943-04-23">23 апреля 1943 года</time>, актовая запись № 87. В свидетельстве о рождении их сына Александра указан Воронеж и <time datetime="1947-06-15">15 июня 1947 года</time>.</p>
+        <p class="sources"><a href="polukhiny.html#reply-ulyov-marriage">Ответ Оренбургского ЗАГС</a> · <a href="#reply-rgiadv">Поиск метрик и сведений об учёбе</a></p>
+      </article>
+    </div>
+
+    <div class="archive-grid" style="margin-top: 14px">
+      <article class="archive-card" id="ivan">
+        <h3>Иван Петрович Баккалинский</h3>
+        <p class="archive-meta">1880 · Киевская губерния · БРЭМ, ф. Р-830, оп. 3, д. 2465</p>
+        <p>ГАХК сообщает об анкетах с фотографиями, справках и заявлении за 1937–1945 годы. В анкете Иван назвал троих сыновей. Георгий уехал в СССР в 1933 году, Александр и Пётр — в 1935-м.</p>
+        <p>В указателе к материалам БРЭМ Пётр записан с отчеством Иванович. Известный из дела УФСБ Пётр Иванович был уроженцем той же губернии и к 1937 году жил в Орске. Точные маршрут и даты выезда Александры и Иды ещё неизвестны.</p>
+        <p class="sources"><a href="#reply-gakhk">Ответ ГАХК № 06.1-13/4467</a></p>
+      </article>
+
+      <article class="archive-card" id="alexander">
+        <h3>Александр Иванович Бакалинский</h3>
+        <p class="archive-meta">1914 — <time datetime="1941-12-08">08.12.1941</time> · военное донесение</p>
+        <p>В донесении он записан красноармейцем-автоматчиком, призванным в Орске. Для семьи указан адрес станция Орск, Новостройка, № 73. Погиб 8 декабря 1941 года у Вишенок в Калининской области. В учёте захоронений указан в братской могиле Страшевичей.</p>
+        <p>Семья отождествляет этого Александра с братом Петра и мужем Екатерины Тимофеевны, сестры Александры. Имя жены в военном донесении отсутствует.</p>
+        <p class="sources"><a href="https://pamyat-naroda.ru/heroes/person-hero104902051/">Донесение о потерях, л. 36, строка 1695</a> · <a href="https://pamyat-naroda.ru/heroes/memorial-chelovek_zahoronenie89736205/">Список захоронения</a></p>
+      </article>
+
+      <article class="archive-card" id="georgiy">
+        <h3>Георгий Иванович Баккалинский</h3>
+        <p class="archive-meta">Выезд в СССР · 1933 год по анкете отца</p>
+        <p>В указателе к делу БРЭМ он назван супругом Апполинарии Петровны Горынцевой. Там же встречается вариант его фамилии Баккалейников.</p>
+        <p>Апполинария родилась в 1915 году в Вятской губернии. В её деле Р-830/3/2463 есть анкеты с фото, эмигрантская книжка, справки и служебные документы 1935–1938 годов. Указаны дела её родителей Петра Григорьевича и Наталии Фёдоровны Горынцевых, № 11163 и 11164.</p>
+        <p>Дальнейший путь Георгия пока не установлен. В «Открытом списке» есть Георгий Бакалинский, 1898 года рождения, из Киева. Его связь с этой семьёй требует проверки отчества и родных.</p>
+        <p class="sources"><a href="https://gakhkk.khabkrai.ru/projects/brem/49027/">Указатель анкеты Апполинарии</a> · <a href="https://ru.openlist.wiki/index.php?curid=2444037">Запись о возможном тёзке</a></p>
+      </article>
+
+      <article class="archive-card" id="raisa">
+        <h3>Раиса Ивановна и Мария Павловна</h3>
+        <p class="archive-meta">БРЭМ, ф. Р-830, оп. 3, д. 2464</p>
+        <p>Раиса родилась в 1924 году на станции Маоэршань. В указателе её родителями названы Иван Петрович и Мария Павловна. Мария, урождённая Кондратьева, родилась в 1893 году. В ответе архива место записано как Петроград.</p>
+        <p>В одном деле сохранились анкеты обеих женщин с фотографиями и опросный лист Марии. Документы датированы 1935–1943 годами. Родство Марии с каждым из троих братьев предстоит сверить по самим анкетам.</p>
+        <p class="sources"><a href="#reply-gakhk">Описание дела в ответе ГАХК</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="harbin" aria-labelledby="harbin-title">
+    <h2 id="harbin-title">Харбин, Пугачи и возвращение</h2>
+    <div class="archive-grid">
+      <article class="archive-card family" id="pugachi">
+        <h3>Тимофей Михайлович и Елизавета Петровна</h3>
+        <p>Семья называет их родителями Александры и Екатерины. В «Весь Харбин» за 1925 год по Ладожской, 72 стоят две записи «Тим. Мих.» и «Елиз. Петр.». У Тимофея есть служебная отметка ПЧ 8 КВЖД. В указателе за 1926 год «Пугач Тим. Мих. (Елиз. Петр.)» записан по Ладожской, 6. Связь этих номеров домов ещё предстоит установить.</p>
+        <p>На обороте семейной фотографии Елизаветы стоят «Пугачева /Лазаревич/», 1880–1948 и Воронеж. Порядок фамилий и даты пока известны по подписи. В документах из Харбина, прочитанных к этой дате, дочери не названы.</p>
+        <p class="sources"><a href="https://book-olds.ru/BookLibrary/106000-Kvantunskaya-obl.-Harbin/1925.-Ves-Harbin-na-1925-god.-Adresnaya-i-Spravochnaya-kniga.html">Справочник 1925 года, с. 273</a> · <a href="https://archive.org/details/VesHarbin/page/n729/mode/1up">Справочник 1926 года, с. 391</a></p>
+      </article>
+
+      <article class="archive-card hypothesis">
+        <h3>Как семья оказалась в Орске</h3>
+        <p>Архивная анкета даёт 1933 год для Георгия и 1935-й для Петра и Александра. Для Петра, Александры и Иды есть документальная точка в Орске в ноябре 1937 года.</p>
+        <p>В доступных газетных списках и заметках о выезде после продажи КВЖД фамилии семьи уверенно не прочитаны. Адрес самих Бакалинских в Харбине, номер эшелона и точные даты переезда женщин и детей пока не установлены. Экземпляр справочника «Весь Харбин» на 1927 год найден по каталогу, его страницы ещё не просмотрены.</p>
+        <p class="sources"><a href="https://forum.vgd.ru/614/166741/">Газетные вырезки за 1935 год</a> · <a href="https://ci.nii.ac.jp/ncid/BD19643566">Каталог справочника 1927 года</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="archives" aria-labelledby="archives-title">
+    <h2 id="archives-title">Архивные документы</h2>
+    <div class="biographies">
+      <article class="archive-card" id="reply-ufsb">
+        <h3>УФСБ по Оренбургской области · дело Петра</h3>
+        <p class="archive-meta"><time datetime="2026-12-14">14.12.2026</time> · № П-1301 · 2 страницы</p>
+        <p>Ответ подтверждает существование архивного уголовного дела № 9428-п и сообщает сведения об аресте, составе семьи, расстреле и реабилитации. Основные даты и семейные сведения приведены в <a href="#petr">карточке Петра</a>.</p>
+      </article>
+
+      <article class="archive-card" id="reply-gakhk">
+        <h3>Государственный архив Хабаровского края · дела БРЭМ</h3>
+        <p class="archive-meta"><time datetime="2026-12-02">02.12.2026</time> · № 06.1-13/4467</p>
+        <p>Архив описал дела № 2463–2465 описи 3 фонда Р-830. Отдельные личные дела Александры Тимофеевны и Елизаветы Петровны по запрошенным фамилиям в этой описи не выявлены. По делу Ивана Петровича подан запрос на архивные материалы. Полные анкеты ещё предстоит прочитать.</p>
+      </article>
+
+      <article class="archive-card" id="reply-rgiadv">
+        <h3>РГИА ДВ · метрические книги КВЖД</h3>
+        <p class="archive-meta"><time datetime="2026-12-10">10.12.2026</time> · № 2893–2897/2026 · получено <time datetime="2026-12-14">14.12.2026</time></p>
+        <p>В просмотренных православных книгах архив не выявил рождения Александры за 1906–1910 годы, рождения Екатерины за 1909–1916 годы и брака Тимофея Михайловича с Елизаветой Петровной за 1900–1908 годы. Часть книг в архив не поступала. В фонде 75 сведений о Тимофее Пугаче и Иване Баккалинском не нашли.</p>
+        <ul>
+          <li><strong>Мария Тимофеевна Пугач</strong> — запись о рождении за 1909 год в книге Харбинской Софийской церкви.</li>
+          <li><strong>Алексей Тимофеевич Пугачёв</strong> — запись о рождении за 1911 год в книге Харбинской Иверской окружной церкви пограничной стражи.</li>
+        </ul>
+        <p>Архив предложил цифровые копии. Чтобы выяснить связь этих записей с семьёй Александры, нужно прочитать имена родителей.</p>
+      </article>
+
+      <article class="archive-card hypothesis">
+        <h3>Рождения, первый брак и учёба</h3>
+        <details>
+          <summary>Метрические записи Александры и Иды</summary>
+          <p>В сборнике документов еврейской общины Харбина том 11 содержит записи о рождениях за 1922–1931 годы. Том 20 охватывает браки 1903–1915 годов, том 23 — 1924–1933 годов. Именных записей этой семьи пока не получено. В Воронеже есть захоронение Иды Петровны Злочевской с датами 1923–2002. Семейная идентификация Иды Баккалинской опирается на запись ФНП с датами 1931–2025.</p>
+          <p class="sources"><a href="https://ci.nii.ac.jp/ncid/BC16717068">Каталог тома о рождениях</a> · <a href="https://kehilalinks.jewishgen.org/harbin/official_documents.htm">Опубликованные документы Харбина</a></p>
+        </details>
+        <details>
+          <summary>Гимназия и коммерческое училище</summary>
+          <p>Учёба Александры известна из семейных воспоминаний. Проверенные Домом русского зарубежья оглавления и опубликованные списки не дали совпадения по фамилиям Пугач, Пугачёва и Бакалинская. Для проверки нужны собственно списки учениц и выпускниц нужного училища.</p>
+        </details>
+      </article>
+    </div>
+  </section>
+  <footer>Обновлено <time datetime="2026-12-14">14 декабря 2026 года</time></footer>
+</main>
+</body>
+</html>
